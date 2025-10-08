@@ -17,7 +17,6 @@ public class Joueur {
 
   public Carte tirerCarte() {
     int index = (int) (Math.random() * this.paquet.size());
-    System.out.println(index);
     return this.paquet.get(index);
   }
 

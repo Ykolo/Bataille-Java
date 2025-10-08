@@ -27,4 +27,17 @@ public class Carte {
   public int getForce() {
     return this.force + 2;
   }
+
+  public Carte[] paquet() {
+    Carte[] paquet = new Carte[Carte.valeurs.length * Carte.couleurs.length];
+    int index = 0;
+    for (String couleur : Carte.couleurs) {
+      for (String valeur : Carte.valeurs) {
+        paquet[index] = new Carte(couleur, valeur);
+        index++;
+      }
+    }
+    return paquet;
+  }
+
 }
