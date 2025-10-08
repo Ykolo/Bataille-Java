@@ -28,4 +28,11 @@ public class Joueur {
     this.paquet.add(carte);
   }
 
+  public void ajouterPoints() {
+    this.points++;
+  }
+
+  public void enleverCarte(Carte carte) {
+    this.paquet.remove(carte);
+  }
 }
