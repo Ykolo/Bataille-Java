@@ -15,6 +15,10 @@ public class Joueur {
     return this.points;
   }
 
+  public ArrayList<Carte> getPaquet() {
+    return this.paquet;
+  }
+
   public Carte tirerCarte() {
     int index = (int) (Math.random() * this.paquet.size());
     return this.paquet.get(index);
@@ -23,4 +27,5 @@ public class Joueur {
   public void ajouterCarte(Carte carte) {
     this.paquet.add(carte);
   }
+
 }
